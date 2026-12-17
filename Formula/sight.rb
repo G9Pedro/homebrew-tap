@@ -1,25 +1,25 @@
 class Sight < Formula
   desc "Rust CLI for 3D reconstruction and measurement from images and video"
   homepage "https://github.com/G9Pedro/sight#readme"
-  version "0.1.2"
+  version "0.1.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/G9Pedro/sight/releases/download/v0.1.2/sight-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "3a8fa385da8b2f83d6f1221a504e7d027f1968820692e96d33ecfed619ed0916"
+      url "https://github.com/G9Pedro/sight/releases/download/v0.1.3/sight-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "5df4b425f3434df39ac3f6d2f71a0aa4dbd0ac2c1abc3f8ac968742fd00a7c2a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/G9Pedro/sight/releases/download/v0.1.2/sight-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "82aeaa7d74c5b5fef529df0ef3df57ee89ccbbb6ab6ee35444179e2669c86c47"
+      url "https://github.com/G9Pedro/sight/releases/download/v0.1.3/sight-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "a190478437d2734aff27541a041331d0d9342d53d78f6a8b4febee552acadedd"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/G9Pedro/sight/releases/download/v0.1.2/sight-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a4b98220d85675fd59db3ba82e286942ec79140d2af02c1a7cf37157d4c02ca4"
+      url "https://github.com/G9Pedro/sight/releases/download/v0.1.3/sight-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c25fdda2e9a459b74e79d9ff35cbaa83d7f46790bd0bb80dc4d9f499db2f6945"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/G9Pedro/sight/releases/download/v0.1.2/sight-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "25ccf17a88ef62f125e4e8425e75d059cdf83d8995f6b034e7b992e34827244c"
+      url "https://github.com/G9Pedro/sight/releases/download/v0.1.3/sight-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cde38c5d7c5999a8676ea893c8d9617389db9059608a672da61dae187dcb81c2"
     end
   end
   license "MIT"
